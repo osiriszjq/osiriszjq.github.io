@@ -6,6 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
+url: "https://osiriszjq.github.io"
+baseurl: ""
 title                    : "Jianqiao Zheng"
 description              : "School of Artificial Intelligence<br>China University of Geosciences (Beijing)"
 repository               : "osiriszjq/osiriszjq.github.io"
@@ -65,9 +67,9 @@ author:
 # Reading Files
 include:
   - .htaccess
-  - _pages
   - files
 exclude:
+  - _pages
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
